@@ -10,9 +10,11 @@
 ---
 
 <!--START_SECTION:activity-->
-### ⚡ Recent GitHub Activity (Last 30 Days)
+### ⚡ Recent GitHub Activity (Last 90 Days)
 
-- 🔒 Pushed 20 commits in a private repo that would return `404` for you
+- ⬆️ Pushed 12 commits to [phansible/phansible](https://github.com/phansible/phansible)
+- 💪 Opened 8 PRs in [phansible/phansible](https://github.com/phansible/phansible)
+- 🔒 Pushed 69 commits in a private repo that would return `404` for you
 - ⬆️ Pushed 3 commits to [phansible/role-apache](https://github.com/phansible/role-apache)
 - 💪 Opened 1 PR in [phansible/role-apache](https://github.com/phansible/role-apache)
 - 🗣 Left 2 comments in [phansible/role-apache](https://github.com/phansible/role-apache)
@@ -20,8 +22,6 @@
 - 💪 Opened 1 PR in [phansible/role-mysql](https://github.com/phansible/role-mysql)
 - 🗣 Left 1 comment in [phansible/role-mysql](https://github.com/phansible/role-mysql)
 - ⬆️ Pushed 5 commits to [phansible/role-mariadb](https://github.com/phansible/role-mariadb)
-- 💪 Opened 1 PR in [phansible/role-mariadb](https://github.com/phansible/role-mariadb)
-- 🗣 Left 1 comment in [phansible/role-mariadb](https://github.com/phansible/role-mariadb)
 <!--END_SECTION:activity-->
 
 ---
